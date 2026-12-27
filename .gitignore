@@ -1,0 +1,27 @@
+# 构建产物
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 生成的二进制/数据产物
+*.pcd
+*.ply
+*.pth
+
+# 运行产物(图像/日志/中间结果, 全部可重新生成)
+*.log
+*.png
+*.tif
+*.json
+!scene_*.json  # 真值/标定 json 是输入数据的一部分(如果将来要放)
+
+# 数据与缓存(数据集太大不进仓库)
+bop_datasets/
+model_dense.ply
+depth_denoised.tif
+
+# Python
+__pycache__/
+*.pyc
